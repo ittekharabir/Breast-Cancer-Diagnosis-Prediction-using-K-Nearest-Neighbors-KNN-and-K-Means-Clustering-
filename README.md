@@ -115,8 +115,3 @@ This project demonstrates the effective use of:
 * **K-Means** for unsupervised grouping
 * **KNN** for high-accuracy breast cancer classification
 
-The pipeline is easy to extend using additional algorithms and visualizations.
-
-
-
-Just tell me!
